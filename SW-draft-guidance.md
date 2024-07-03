@@ -74,6 +74,6 @@ You should only use footnotes when absolutely necessary and when you need to lab
 
 | Scenario | What to do |
 | :- | :- |
-| Note is relevant to all data measures for a specific reference in a dimension, for example all the data measures for a specific year | <ul><li>If using a common lookup table, [create a row notes csv file](#)</li><li>If uploading your own lookup table, add note to the English and Welsh notes columns</li></ul> |
+| Note is relevant to all data measures for a specific reference in a dimension, for example all the data measures for a specific year | <ul><li>If using a common lookup table, [create a row notes csv file](#)</li><li>If uploading your own lookup table, add notes to the English and Welsh notes columns</li></ul> |
 | Note is relevant to an entire dimension | [Add note to the dimension in SW3](#) |
-| Note is relevant to all data measures in a table | Add note to ‘Statistical quality’ metadata section |
+| Note is relevant to all data measures in a table | [Add note to ‘Statistical quality’ metadata section](#) |
