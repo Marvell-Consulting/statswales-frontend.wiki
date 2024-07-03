@@ -22,7 +22,7 @@ You should include rows in your data table for any totals you want included with
 **How to do this**:
 
 ## Lookup tables
-When you build your cube in SW3, you’ll need to use a lookup table for each dimension in your data table. In our example table, this would mean lookup tables for ‘AreaCode’, ‘YearCode’ and ‘BandCode’. You do not need to add lookup tables for [footnote codes].
+When you build your cube in SW3, you’ll need to use a lookup table for each dimension in your data table. In our example table, this would mean lookup tables for ‘AreaCode’, ‘YearCode’ and ‘BandCode’. You do not need to add lookup tables for [footnote codes](#footnotes).
 
 SW3 contains common lookup tables for the following types of dimension:
 * Geography
@@ -52,3 +52,28 @@ Example lookup table for tax band code:
 | B | B | B | 3 | | |
 | C | C | C | C | | |
 | D | D | D | D | | |
+
+## Footnotes
+In SW3 we use standardised footnote shortcodes, following [public sector standards](https://analysisfunction.civilservice.gov.uk/policy-store/symbols-in-tables-definitions-and-help/). These are as follows:
+
+| Shortcode | Meaning | Use |
+| :- | :- | :- |
+| c | Confidential information | For example, if you could identify details about a single respondent from the data |
+| e | Estimated | When a data point is an estimated value |
+| f | Forecast | When a data point is a calculated future value instead of an observed value |
+| k | Low figure | A low figure that appears as a zero when rounded |
+| p | Provisional | When data points are yet to be finalised, or are expected to be revised |
+| r | Revised | When a data point has been revised since it was first published |
+| u | Low reliability | When data points are of low statistical quality |
+| x | Missing data | For example, where data is not collected in a region |
+| z | Not applicable | For example, in tables of employment where people under 16 cannot legally be employed |
+
+If you need to provide extra, non-standard information clarifying any of these footnote codes, this should be provided in free text in the [‘Statistical quality’ metadata section](#).
+
+You should only use footnotes when absolutely necessary and when you need to label a specific data measure. For other cases, you have the following options:
+
+| Scenario | What to do |
+| :- | :- |
+| Note is relevant to all data measures for a specific reference in a dimension, for example all the data measures for a specific year | <ul><li>If using a common lookup table, [create a row notes csv file](#)</li><li>If uploading your own lookup table, add note to the English and Welsh notes columns</li></ul> |
+| Note is relevant to an entire dimension | [Add note to the dimension in SW3](#) |
+| Note is relevant to all data measures in a table | Add note to ‘Statistical quality’ metadata section |
