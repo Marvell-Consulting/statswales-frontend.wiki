@@ -16,12 +16,12 @@ Example data table for council tax bands:
 | 512 | 199697 | C | e | 411.01 |
 | 512 | 199697 | D | | 462.39 |
 
-## Totals
+### Totals
 You should include rows in your data table for any totals you want included with the dataset. 
 
 **How to do this**:
 
-## Lookup tables
+### Lookup tables
 When you build your cube in SW3, you’ll need to use a lookup table for each dimension in your data table. In our example table, this would mean lookup tables for ‘AreaCode’, ‘YearCode’ and ‘BandCode’. You do not need to add lookup tables for [footnote codes](#footnotes).
 
 SW3 contains common lookup tables for the following types of dimension:
@@ -53,7 +53,7 @@ Example lookup table for tax band code:
 | C | C | C | C | | |
 | D | D | D | D | | |
 
-## Footnotes
+### Footnotes
 In SW3 we use standardised footnote shortcodes, following [public sector standards](https://analysisfunction.civilservice.gov.uk/policy-store/symbols-in-tables-definitions-and-help/). These are as follows:
 
 | Shortcode | Meaning | Use |
