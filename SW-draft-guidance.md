@@ -1,5 +1,5 @@
-# Data preparation
-## Data tables
+## Data preparation
+### Data tables
 
 For new datasets you need to have, at minimum, a data or fact table. The table should be in csv format and contain:
 * data measures
