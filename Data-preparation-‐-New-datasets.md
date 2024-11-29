@@ -219,3 +219,69 @@ If you need to add multiple note codes to a single data value, these should be c
 
 ### Other notes
 All other notes about dimensions or the dataset should be provided in the most appropriate [metadata section](#metadata).
+
+## Metadata
+Before you create a new dataset in SW3, you should prepare all the related metadata you need. You should provide this all in the same language. This should be whichever language you’ll use when using SW3, either English or Welsh. Translations of metadata into the other language are [processed with all other translations](Creating-a-new-dataset-in-SW3#translations).
+
+The following is all the metadata you’ll need to provide.
+### Title
+* The title that will appear with the dataset on the StatsWales website
+* Should be short, descriptive and unique
+* The system will tell you if you enter a title that is already in use by a live, published dataset
+
+### Summary
+* In short, simple sentences explain what this dataset is about and what it shows
+* Describe which dimensions have been used and, if needed, why they’ve been used
+* This should ideally not be more than 2-3 paragraphs long
+* Anything related to data collection or data quality should not be included, and be kept to their respective sections
+
+### Data collection or calculation
+In short, simple sentences explain either:
+* the methodology used to collect the data
+* the methodology used to calculate the data
+* both of the above
+
+### Statistical quality
+In short, simple sentences explain any issues or methodological changes related to the dataset including any:
+* notes relevant to all data values in the dataset
+* custom explanations needed to clarify any data value note codes used
+
+If available, you can include a high-level summary of the statistical quality report. You should add a link to the report in the ‘Related reports’ section, not as a link here.
+
+#### Rounding applied
+There is also a subsection within this section to indicate if any rounding has been applied, and if it has, explain it in short, simple sentences.
+
+### Data sources
+This is split into data providers, such as ‘Office for National Statistics (ONS)’, and sources from those data providers, such as ‘2021 Census’. In some instances, you may only know the data provider and not a specific source from that provider, for example ‘Health Behaviours in School-aged Children (HBSC)’.
+
+You can add multiple sources if required.
+
+The [list of data providers and sources [link TBD]](#) is centrally managed. If you need to have a data provider or source added to the list, you need to:
+* email ... at ... [process TBD]
+* provide the name of the data provider and source in both English and Welsh
+
+You’ll be notified once the data provider and source have been added to the list. You’ll then be able to select them in SW3.
+
+### Related reports
+You should provide links to any related reports, which may include:
+* GOV.WALES statistics and research releases
+* statistical quality reports
+* other related work
+
+You need to provide the URL of the report, and the link text that will appear on the webpage. The link text should be the title or a short description of the report, not the URL.
+
+### How often the dataset is updated
+Indicate whether the dataset will be regularly updated or not - either because it’s one-off data or it’s stopped being updated. You have the option to provide the period between updates in days, weeks, months, quarters or years.
+
+### Designation
+There are [different types of official statistics designations](https://uksa.statisticsauthority.gov.uk/about-the-authority/uk-statistical-system/types-of-official-statistics/). The definition of each of these are:
+
+| Designation | What it means |
+| :- | :- |
+| Official statistics | Statistics produced by Crown bodies and other organisations listed within an Official Statistics Order, on behalf of the UK government or devolved administrations |
+| Accredited official statistics(formerly National Statistics) | Official statistics that the Office for Statistics Regulation (OSR) has independently reviewed and confirmed comply with the standards of trustworthiness, quality and value |
+| Official statistics in development(formerly experimental statistics) | Official statistics that are undergoing a development; they may be new or existing statistics, and will be tested with users, in line with the standards of trustworthiness, quality and value |
+| No designation | Any other statistics |
+
+### Relevant topics
+You should select as many topics as are relevant to the dataset. This selection will allow consumers to more easily locate and identify datasets of interest to them. It’s important to consider the different ways consumers may categorise what a dataset covers.
