@@ -100,4 +100,72 @@ SW3 can only accept certain date formats in your data table. When you [build you
 
 The dates that will appear on the consumer website, that is the English and Welsh descriptions, are standardised and built into the system.
 
-Year formats
+##### Year formats
+| Format in data table | Example | How it will appear on website |
+| :- | :- | :- |
+| YYYYYYYY | 20222023 | 2022-23 |
+| YYYY-YYYY | 2022-2023 | 2022-23 |
+| YYYY/YYYY | 2022/2023 | 2022/23 |
+| YYYYYY | 202223 | 2022-23 |
+| YYYY-YY | 2022-23 | 2022-23 |
+| YYYY/YY | 2022/23 | 2022/23 |
+| YYYY | 2022 | 2022 |
+
+##### Quarter formats
+Any of the year formats followed by a quarter code.
+
+| Quarter format in data table | Example | How it will appear on website |
+| :- | :- | :- |
+| QX | 2022Q1 | Q1 2022 |
+| _QX | 2022_Q1 | Q1 2022 |
+| -QX | 2022-Q1 | Q1 2022 |
+| X | 20221 | Q1 2022 |
+| _X | 2022_1 | Q1 2022 |
+| -X | 2022-1 | Q1 2022 |
+
+##### Month formats
+Any of the year formats followed by a month code.
+
+| Month format in data table | Example | How it will appear on website |
+| :- | :- | :- |
+| MMM | 2022Jan | January 2022 |
+| mMM | 2022m01 | January 2022 |
+| MM | 202201 | January 2022 |
+
+##### Specific dates
+| Format in data table | Example | How it will appear on website |
+| :- | :- | :- |
+| DD/MM/YYYY | 01/01/2022 | 1 January 2022 |
+| DD-MM-YYYY | 01-01-2022 | 1 January 2022 |
+| YYYY-MM-DD | 2022-01-01 | 1 January 2022 |
+| YYYYMMDD | 20220101 | 1 January 2022 |
+
+##### Year type
+You also need to know the type of year the dimension covers, either:
+* Academic (1 September to 31 August)
+* Calendar (1 January to 31 December)
+* Financial (1 April to 31 March)
+* Tax (6 April to 5 April)
+
+### User-generated reference data
+For dimensions not containing any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
+
+Your lookup table should be in [csv format](#csv-format) and contain the following columns:
+| Heading | What the column contains |
+| :- | :- |
+| RefCode | Reference codes |
+| Description_en | Description (English) |
+| Description_cy | Description (Welsh) |
+| SortOrder | Sort order (if needed) |
+| Hierarchy | Hierarchy |
+
+Example part of lookup table for tax band code:
+| RefCode | Description_en | Description_cy | SortOrder |
+| :- | :- | :- | :- |
+| A- | A- | A- | 1 |
+| A | A | A | 2 |
+| B | B | B | 3 |
+| C | C | C | 4 |
+| D | D | D | 5 |
+
+It is important **these specific column headings** are used. Lookup table notes are not accepted in SW3. Any notes needed should be provided in the most appropriate [metadata section](#metadata).
