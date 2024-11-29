@@ -4,19 +4,30 @@ Datasets consist of a set of statistics and their associated metadata. The datas
 
 For new datasets you need to have a data table. The table should be in CSV format and contain columns for:
 * data values (including rows for any calculated totals or averages you want to include)
-* all relevant dimensions and [reference codes](#reference-data-(lookup-tables-and-date-formatting))
+* all relevant dimensions and [reference codes](#reference-data-lookup-tables-and-date-formatting)
 * [measure or data types](#measure-or-data-types)
 * [standardised shorthand](#notes) note codes to label specific data values (if required)
 
-Example data table for council tax bands:
+In this guidance, we’ll be using the example scenario of data for council tax bands. Here are example rows of a data table for this scenario:
 
-| AreaCode | YearCode | BandCode | FootnoteCodes | Data |
-| :- | :- | :- | :- | :- |
-| 512 | 199697 | A | | 256.88 |
-| 512 | 199697 | A- | x | |
-| 512 | 199697 | B | | 359.64 |
-| 512 | 199697 | C | e | 411.01 |
-| 512 | 199697 | D | | 462.39 |
+| AreaCode | YearCode | BandCode | NoteCodes | Measure or data type | Data |
+| :- | :- | :- | :- | :- | :- |
+| 512 | 199697 | A- | | 1 | 256.88 |
+| 512 | 199697 | A | x | | |
+| 512 | 199697 | B | | 1 | 359.64 |
+| 512 | 199697 | C | e | 1 | 411.01 |
+| 512 | 199697 | D | | 1 | 462.39 |
+
+### CSV format
+The CSV file should have:
+* values separated by commas
+* headings in the first row
+* " " used for quote marks, if needed
+* columns in any order
+* data values as numeric values only
+
+### Headings
+Column headings should have meaningful names, so that you know what each column contains. This will be important when [uploading your CSV](creating-a-new-dataset-in-SW3) into SW3. They can have spaces between words if required.
 
 ### Totals
 You should include rows in your data table for any totals you want included with the dataset. 
