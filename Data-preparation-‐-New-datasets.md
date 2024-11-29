@@ -1,10 +1,12 @@
-## Data preparation
-### Data tables
+Datasets consist of a set of statistics and their associated metadata. The dataset is built in SW3 as a data cube from a data table and reference, or lookup, data.
 
-For new datasets you need to have, at minimum, a data or fact table. The table should be in csv format and contain:
-* data measures
-* references to all relevant dimensions
-* standard footnote shortcodes to label specific data measures, as required
+## Data tables
+
+For new datasets you need to have a data table. The table should be in CSV format and contain columns for:
+* data values (including rows for any calculated totals or averages you want to include)
+* all relevant dimensions and [reference codes](#reference-data-(lookup-tables-and-date-formatting))
+* [measure or data types](#measure-or-data-types)
+* [standardised shorthand](#notes) note codes to label specific data values (if required)
 
 Example data table for council tax bands:
 
@@ -53,6 +55,7 @@ Example lookup table for tax band code:
 | C | C | C | C | | |
 | D | D | D | D | | |
 
+## Reference data (lookup tables and date formatting)
 ### Footnotes
 In SW3 we use standardised footnote shortcodes, following [public sector standards](https://analysisfunction.civilservice.gov.uk/policy-store/symbols-in-tables-definitions-and-help/). These are as follows:
 
