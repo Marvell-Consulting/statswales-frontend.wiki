@@ -221,7 +221,7 @@ If you need to add multiple note codes to a single data value, these should be c
 All other notes about dimensions or the dataset should be provided in the most appropriate [metadata section](#metadata).
 
 ## Metadata
-Before you create a new dataset in SW3, you should prepare all the related metadata you need. You should provide this all in the same language. This should be whichever language you’ll use when using SW3, either English or Welsh. Translations of metadata into the other language are [processed with all other translations](Creating-a-new-dataset-in-SW3#translations).
+Before you create a new dataset in SW3, you should prepare all the related metadata you need. You should provide this **all in the same language**. This should be whichever language you’ll use when using SW3, either English or Welsh. Translations of metadata into the other language are [processed with all other translations](Creating-a-new-dataset-in-SW3#translations).
 
 The following is all the metadata you’ll need to provide.
 ### Title
@@ -246,7 +246,7 @@ In short, simple sentences explain any issues or methodological changes related 
 * notes relevant to all data values in the dataset
 * custom explanations needed to clarify any data value note codes used
 
-If available, you can include a high-level summary of the statistical quality report. You should add a link to the report in the ‘Related reports’ section, not as a link here.
+If available, you can include a **high-level summary** of the statistical quality report. You should add a link to the report in the ‘Related reports’ section, not as a link here.
 
 #### Rounding applied
 There is also a subsection within this section to indicate if any rounding has been applied, and if it has, explain it in short, simple sentences.
