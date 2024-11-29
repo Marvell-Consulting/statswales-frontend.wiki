@@ -22,3 +22,47 @@ Example rows of update data table for council tax bands, adding new data for 202
 
 _Please note this example is for demonstration purposes only and is not a genuine update._
 
+## Replacing all existing data
+If you need to replace existing data, currently in SW3 your update data table should contain **all data values for the dataset**. This may include both data values that need to be changed and those that don’t.
+
+It is very important that you ensure:
+* the data in the update data table is correct
+* no data will be lost from the currently published dataset (unless it needs to be [removed for a legitimate reason](#removing-data))
+* all revised data values have [an ‘r’ in the note code column](notes)
+
+Example rows of update data table for council tax bands, revising data for 2022/23 for Isle of Anglesey:
+
+| AreaCode | YearCode | BandCode | NoteCodes | Measure or data type | Data |
+| :- | :- | :- | :- | :- | :- | 
+| 512 | 2022/23 | G | r | 1 | 3042.10 |
+| 512 | 2022/23 | H | r | 1 | 3650.60 |
+| 512 | 2022/23 | I | r | 1 | 4259.03 |
+| 514 | 2022/23 | A- |   | 1 | 1104.00 |
+| 514 | 2022/23 | A |   | 1 | 1324.80 |
+
+_Please note this example is for demonstration purposes only and is not a genuine update._
+
+## Adding and replacing data
+If you need to both add new data and replace existing data, you must combine these into **a single update table**, which contains **all data values for the dataset**. 
+
+## Removing data
+You should only remove data values if there is a legitimate, statistical reason for doing so. To remove data, you should follow the same process as for replacing data but with:
+* empty cells for the removed data values
+* the [appropriate data value note shorthand](notes) included to explain why the data is no longer present
+
+Depending on the reason for removal, it may be necessary to add an explanation to the [‘Statistical quality’ metadata section](Data-preparation---New-datasets#statistical-quality).
+
+Example rows of update data table for council tax bands, removing data for council tax band A- prior to 2001/02:
+
+| AreaCode | YearCode | BandCode | NoteCodes | Measure or data type | Data |
+| :- | :- | :- | :- | :- | :- |
+| 512 | 1998/99 | A- | z |   |   |
+| 512 | 1999/00 | A- | z |   |   |
+| 512 | 2000/01 | A- | z |   |   |
+| 512 | 2001/02 | A- |   | 1 | 359.52 |
+| 512 | 2002/03 | A- |   | 1 | 395.03 |
+
+Please note this example is for demonstration purposes only and is not a genuine update.
+
+## Updating metadata
+Any [section of the metadata](Data-preparation---New-datasets#metadata) can be updated if needed. This can be done whether the data itself is being updated or not. It may also be necessary to explain why the metadata has been changed, within the relevant section.
