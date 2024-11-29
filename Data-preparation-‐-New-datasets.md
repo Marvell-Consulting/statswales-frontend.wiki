@@ -29,65 +29,75 @@ The CSV file should have:
 ### Headings
 Column headings should have meaningful names, so that you know what each column contains. This will be important when [uploading your CSV](creating-a-new-dataset-in-SW3) into SW3. They can have spaces between words if required.
 
-### Totals
-You should include rows in your data table for any totals you want included with the dataset. 
+### Totals and averages
+You should include rows in your data table for any totals or averages you want to include with the dataset. The rows should contain:
+* totals or averages
+* correct [references codes](#reference-data-lookup-tables-and-date-formatting) or [date formats](#date-formatting)
+* a [standard note code](#notes) indicating whether the data value is a total (t) or an average (a)
 
-**How to do this**:
+In our council tax example, the AreaCode dimension refers to local authorities. If you wanted to include a total for the whole of Wales, you would need to include a row containing the total, the reference code for Wales [596] and a ‘t’ note code. If the value for Wales was an average, this would be an ‘a’ note code.
 
-### Lookup tables
-When you build your cube in SW3, you’ll need to use a lookup table for each dimension in your data table. In our example table, this would mean lookup tables for ‘AreaCode’, ‘YearCode’ and ‘BandCode’. You do not need to add lookup tables for [footnote codes](#footnotes).
-
-SW3 contains common lookup tables for the following types of dimension:
-* Geography
-* Time series
-* Sex and gender
-* Ethnicity
-
-Using these common, standardised lookup tables ensures better consistency across StatsWales and improved usability for data consumers. It is strongly recommended you use these lookup tables for these dimensions. You can [access the lookup tables](#) at any time.
- 
-You must use the reference codes that appear in these lookup tables in your data table. This will ensure that the system can build your cube quickly and with less chance of errors.
-
-In our example, there is no common lookup table available for ‘BandCode’, as this refers to domain specific codes related to council tax bands. In these scenarios, you should prepare your own lookup tables, which you will upload to SW3. 
-
-Your lookup table should be in csv format and contain columns for:
-* unique identifiers, also known as reference codes
-* descriptions in English and Welsh
-* sort orders in English and Welsh (if relevant)
-* hierarchies (if relevant)
-* notes in English and Welsh (if required)
-
-Example lookup table for tax band code:
-
-| BandCode | DescriptionEn | DescriptionCy | SortOrder | NotesEn | NotesCy |
-| :- | :- | :- | :- | :- | :- |
-| A- | A- | A- | 1 | | |
-| A | A | A | 2 | Example note about band A | Nodyn enghreifftiol am y band A |
-| B | B | B | 3 | | |
-| C | C | C | C | | |
-| D | D | D | D | | |
+If your data contains hierarchies with multiple layers - for example economic regions, which are groupings of local authorities - you can provide multiple totals or averages. For example, a total for each economic region and a total for Wales.
 
 ## Reference data (lookup tables and date formatting)
-### Footnotes
-In SW3 we use standardised footnote shortcodes, following [public sector standards](https://analysisfunction.civilservice.gov.uk/policy-store/symbols-in-tables-definitions-and-help/). These are as follows:
+When you build your dataset in SW3, you’ll need to select reference data for each dimension in your data table. In our example table, this would mean selecting lookup tables for ‘AreaCode’ and ‘BandCode’, and confirming date formats for 'YearCode'. You do not need to add lookup tables for [data value notes](#notes).
 
-| Shortcode | Meaning | Use |
-| :- | :- | :- |
-| c | Confidential information | For example, if you could identify details about a single respondent from the data |
-| e | Estimated | When a data point is an estimated value |
-| f | Forecast | When a data point is a calculated future value instead of an observed value |
-| k | Low figure | A low figure that appears as a zero when rounded |
-| p | Provisional | When data points are yet to be finalised, or are expected to be revised |
-| r | Revised | When a data point has been revised since it was first published |
-| u | Low reliability | When data points are of low statistical quality |
-| x | Missing data | For example, where data is not collected in a region |
-| z | Not applicable | For example, in tables of employment where people under 16 cannot legally be employed |
+### Standardised reference data
+SW3 has standardised, centrally-managed lookup tables for:
+* age
+* ethnicity
+* geography
+* religion
+* sex and gender
 
-If you need to provide extra, non-standard information clarifying any of these footnote codes, this should be provided in free text in the [‘Statistical quality’ metadata section](#).
+SW3 does not use lookup tables for dimensions containing dates, instead taking a [standardised approach to formatting](#date-formatting).
 
-You should only use footnotes when absolutely necessary and when you need to label a specific data measure. For other cases, you have the following options:
+Using standardised reference data for these data types:
+* ensures better consistency across StatsWales
+* standardises English and Welsh descriptions
+* improves usability for data consumers
 
-| Scenario | What to do |
-| :- | :- |
-| Note is relevant to all data measures for a specific reference in a dimension, for example all the data measures for a specific year | <ul><li>If using a common lookup table, [create a row notes csv file](#)</li><li>If uploading your own lookup table, add notes to the English and Welsh notes columns</li></ul> |
-| Note is relevant to an entire dimension | [Add note to the dimension in SW3](#) |
-| Note is relevant to all data measures in a table | [Add note to ‘Statistical quality’ metadata section](#) |
+You can [access the standardised lookup tables [link TBD]](#) at any time. You must use the reference codes that appear in these lookup tables in your data table. This will ensure that the system can build your dataset effectively and with less chance of errors.
+
+#### Geography
+SW3 contains standardised lookup tables and hierarchies for:
+* Agricultural regions
+* Built-up areas
+* Economic regions
+* Education consortia
+* Electoral wards
+* ITL (International Territorial Levels) regions
+* Fire and rescue authorities
+* GP practices
+* Hospitals
+* National parks
+* Local authorities
+* Local authorities divided into areas inside and outside national parks
+* Local health boards
+* Primary care clusters
+* Police authorities
+* Rail stations
+* Schools
+* Senedd constituencies
+* Senedd electoral regions
+* Super output areas (MSOAs and LSOAs)
+* UK regions
+* Westminster constituencies
+
+Local authorities can be grouped into the following hierarchies:
+* Agricultural regions
+* City regions
+* Economic regions
+* Education consortia
+* Fire and rescue authorities
+* Local health boards
+* Police authorities
+
+If your data involves any of these hierarchies, you need to include values for all hierarchical groupings. These will be either [totals or averages](#totals-and-averages). For example, the values for each economic region will be a total of all the local authorities in that region.
+
+#### Date formatting
+SW3 can only accept certain date formats in your data table. When you [build your dataset](Creating-a-new-dataset-in-SW3) in SW3, for dimensions containing dates [you’ll be asked about the date formats you’ve used](Creating-a-new-dataset-in-SW3#date-formatting).
+
+The dates that will appear on the consumer website, that is the English and Welsh descriptions, are standardised and built into the system.
+
+Year formats
