@@ -50,7 +50,7 @@ You should only remove data values if there is a legitimate, statistical reason 
 * empty cells for the removed data values
 * the [appropriate data value note shorthand](notes) included to explain why the data is no longer present
 
-Depending on the reason for removal, it may be necessary to add an explanation to the [‘Statistical quality’ metadata section](Data-preparation---New-datasets#statistical-quality).
+Depending on the reason for removal, it may be necessary to add an explanation to the [‘Statistical quality’ metadata section](Data-preparation-%E2%80%90-New-datasets#statistical-quality).
 
 Example rows of update data table for council tax bands, removing data for council tax band A- prior to 2001/02:
 
@@ -65,4 +65,4 @@ Example rows of update data table for council tax bands, removing data for counc
 Please note this example is for demonstration purposes only and is not a genuine update.
 
 ## Updating metadata
-Any [section of the metadata](Data-preparation---New-datasets#metadata) can be updated if needed. This can be done whether the data itself is being updated or not. It may also be necessary to explain why the metadata has been changed, within the relevant section.
+Any [section of the metadata](Data-preparation-%E2%80%90-New-datasets#metadata) can be updated if needed. This can be done whether the data itself is being updated or not. It may also be necessary to explain why the metadata has been changed, within the relevant section.
