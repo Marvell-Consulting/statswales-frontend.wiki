@@ -1,4 +1,4 @@
-[Data preparation - New datasets](/Data-preparation-‐-New-datasets)
+[Data preparation - New datasets](Data-preparation-‐-New-datasets)
 
 [Data preparation - Updating datasets](#)
 
