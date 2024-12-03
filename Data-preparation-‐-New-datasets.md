@@ -116,12 +116,12 @@ Any of the year formats followed by a quarter code.
 
 | Quarter format in data table | Example | How it will appear on website |
 | :- | :- | :- |
-| QX | 2022Q1 | Q1 2022 |
-| _QX | 2022_Q1 | Q1 2022 |
-| -QX | 2022-Q1 | Q1 2022 |
-| X | 20221 | Q1 2022 |
-| _X | 2022_1 | Q1 2022 |
-| -X | 2022-1 | Q1 2022 |
+| Qx | 2022Q1 | Q1 2022 |
+| _Qx | 2022_Q1 | Q1 2022 |
+| -Qx | 2022-Q1 | Q1 2022 |
+| x | 20221 | Q1 2022 |
+| _x | 2022_1 | Q1 2022 |
+| -x | 2022-1 | Q1 2022 |
 
 ##### Month formats
 Any of the year formats followed by a month code.
