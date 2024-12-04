@@ -45,12 +45,15 @@ Once you’ve completed all text entry fields, you’ll be able to export all th
 1. You can now preview your dataset fully in both English and Welsh
 
 ## Publishing
-### Publisher organisation and contact
-Select your organisation and the best team contact email address.
+### Publisher organisation and team
+Select your organisation and team. Teams have a set contact email address associated with them.
 
-The [list of contact email addresses [link TBD]](#) is centrally managed. If you need to have an email address added to the list, you need to:
+The [list of organisations and teams [link TBD]]#) is centrally managed. If you need to have a team added to the list, you need to:
 * email ... at ... [process TBD]
-* provide the email address in both English and Welsh
+* provide the team and its email address in both English and Welsh
+
+#### Dataset ID
+Once you select a team, this will generate the ID for your cube. The ID consists of a unique combination of the 4 letter code for your team and 4 numbers. For example, TRAN2001 for a ‘Transport’ dataset.
 
 ### When the dataset should be published
 Indicate what date and time the dataset should be published. 
