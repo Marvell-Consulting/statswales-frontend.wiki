@@ -48,7 +48,7 @@ Once you’ve completed all text entry fields, you’ll be able to export all th
 ### Publisher organisation and team
 Select your organisation and team. Teams have a set contact email address associated with them.
 
-The [list of organisations and teams [link TBD]]#) is centrally managed. If you need to have a team added to the list, you need to:
+The [list of teams [link TBD]]#) is centrally managed. If you need to have a team added to the list, you need to:
 * email ... at ... [process TBD]
 * provide the team and its email address in both English and Welsh
 
