@@ -202,7 +202,7 @@ You should only add a note to a specific data value when absolutely necessary. S
 | Shorthand <br>(Not case sensitive) | Meaning | Use |
 | :- | :- | :- |
 | a | Average | When a data value is an average of other values |
-| c | Confidential information | For example, if a data value has been suppressed because you could identify details about specific people from the data.<br>Note that there is no way in SW3 to mask or suppress values, so this must be done in your data table. |
+| c | Confidential information | For example, if a data value has been suppressed because you could identify details about specific people from the data.<br><br>_Note that there is no way in SW3 to mask or suppress values, so this must be done in your data table._ |
 | e | Estimated | When a data value is an estimated value |
 | f | Forecast | When a data value is a calculated future value instead of an observed value |
 | k | Low figure | A low figure that appears as a zero when rounded |
