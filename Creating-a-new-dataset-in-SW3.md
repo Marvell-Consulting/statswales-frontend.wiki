@@ -58,7 +58,7 @@ Once you select a team, this will generate the ID for your cube. The ID consists
 ### When the dataset should be published
 Indicate what date and time the dataset should be published. 
 * Date must be at least X days from when you create the dataset in SW3
-* Time is 9:30am by default; only change this if a different time is absolutely necessary.
+* Time is 9:30am by default - only change this if a different time is absolutely necessary
 
 ### Submit
 Submit the dataset for publishing on selected publishing date.
