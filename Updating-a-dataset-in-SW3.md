@@ -1,10 +1,10 @@
 ## Data
 From your home screen, select the dataset you need to update. On the next screen select ‘Update this dataset’. 
 
-Using your [prepared update data table](Data-preparation-%E2%80%90-Updating-datasetsy), go through the following steps:
+Using your [prepared update data table](Data-preparation-%E2%80%90-Updating-datasets), go through the following steps:
 1. Click ‘Data table’ from your dataset overview
-1. Select whether you’re adding new data, replacing all existing data, or both
-1. Upload and check your update data table<ul><li>If there are any issues with your table, the system will explain the issue and what you need to do to fix it.</li></ul>
+1. Select whether you’re adding new data only or replacing all existing data<ul><li>‘Replacing all existing data’ can include adding new data as well</li></ul>
+1. Upload and check your update data table<ul><li>If there are any issues with your table, the system will explain the issue and what you need to do to fix it</li></ul>
 1. If you’re replacing existing data, you’ll need to add revision notes explaining in short, simple sentences:<ul><li>what data has been changed</li><li>why the data has been changed</li></ul>
 1. Review the updates are correct and confirm the update
 
