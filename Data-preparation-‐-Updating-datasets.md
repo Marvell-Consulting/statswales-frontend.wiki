@@ -7,7 +7,7 @@ You can check the formatting and columns of the originally uploaded data table i
 * selecting the dataset you need to update from your home screen
 * selecting ‘View originally uploaded data table’
 
-## Adding new data
+## Adding new data only
 This means adding data values for data that is not currently in the dataset. For example, data values for the most recent year. The update data table should contain **only the new data values you’re adding**.
 
 Example rows of update data table for council tax bands, adding new data for 2024/25:
