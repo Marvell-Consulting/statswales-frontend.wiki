@@ -142,10 +142,11 @@ Any of the year formats followed by a month code.
 
 ##### Year type
 You also need to know the type of year the dimension covers, either:
-* Academic (1 September to 31 August)
 * Calendar (1 January to 31 December)
+* Meteorological (1st March to 28th or 29th February)
 * Financial (1 April to 31 March)
 * Tax (6 April to 5 April)
+* Academic (1 September to 31 August)
 
 ### User-generated reference data
 For dimensions not containing any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
