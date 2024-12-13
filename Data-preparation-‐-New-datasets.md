@@ -6,7 +6,7 @@ For new datasets you need to have a data table. The table should be in CSV forma
 * data values (including rows for any calculated totals or averages you want to include)
 * all relevant dimensions and [reference codes](#reference-data-lookup-tables-and-date-formatting)
 * [measure or data types](#measure-or-data-types)
-* [standardised shorthand](#notes) note codes to label specific data values - this column **must still be included** even if you do not have any note codes
+* [standardised shorthand](#notes) note codes to label specific data values - **you must include this column**, even if you do not have any note codes to include
 
 In this guidance, we’ll be using the example scenario of data for council tax bands. Here are example rows of a data table for this scenario:
 
@@ -198,7 +198,9 @@ _Please note this example is for demonstration purposes only and is not a genuin
 
 ## Notes
 ### Data value notes (formerly footnotes and missing data)
-You should only add a note to a specific data value when absolutely necessary. SW3 uses shorthand note codes, with standardised explanations, closely following [public sector standards](https://analysisfunction.civilservice.gov.uk/policy-store/symbols-in-tables-definitions-and-help/). These are as follows:
+You should only add a note to a specific data value if it's necessary to understand the data. However, **you must include a column for note codes** in your data table, even if you do not have any note codes to include.
+
+SW3 uses shorthand note codes, with standardised explanations, closely following [public sector standards](https://analysisfunction.civilservice.gov.uk/policy-store/symbols-in-tables-definitions-and-help/). These are as follows:
 
 | Shorthand <br>(Not case sensitive) | Meaning | Use |
 | :- | :- | :- |
