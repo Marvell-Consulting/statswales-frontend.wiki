@@ -3,7 +3,7 @@ Datasets consist of a set of statistics and their associated metadata. The datas
 ## Data tables
 
 For new datasets you need to have a data table. The table should be in CSV format and contain columns for:
-* data values (including rows for any calculated totals or averages you want to include)
+* data values (including rows for any calculated [totals or averages](#totals-and-averages) you want to include)
 * all relevant dimensions and [reference codes](#reference-data-lookup-tables-and-date-formatting)
 * [measure or data types](#measure-or-data-types)
 * [standardised shorthand](#notes) note codes to label specific data values - **you must include this column**, even if you do not have any note codes to include
