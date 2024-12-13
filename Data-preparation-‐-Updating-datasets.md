@@ -46,7 +46,9 @@ _Please note this example is for demonstration purposes only and is not a genuin
 If you need to both add new data and replace existing data, you must combine these into **a single update table**, which contains **all data values for the dataset**. 
 
 ## Removing data
-You should only remove data values if there is a legitimate, statistical reason for doing so. To remove data, you should follow the same process as for replacing data but with:
+You should only remove data values if there is a legitimate, statistical reason for doing so. You cannot remove whole rows from your dataset.
+
+To remove data values, you should follow the same process as for replacing data but with:
 * empty cells for the removed data values
 * the [appropriate data value note shorthand](notes) to explain why the data value is no longer present, as well as the ‘r’ indicating this is a revision
 
