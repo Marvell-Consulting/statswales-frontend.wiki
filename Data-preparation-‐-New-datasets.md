@@ -184,15 +184,16 @@ For a dimension containing measure or data types, you should prepare your own lo
 | RefCode | Reference codes |
 | Measure or data type | Any of the following:<ul><li>Numerical values</li><li>Percentage</li><li>Rank</li><li>Decile</li><li>Quintile</li><li>...</li></ul> |
 | Format | Any of the following:<ul><li>Decimal</li><li>Float</li><li>Integer</li><li>Long</li><li>Percentage</li><li>String</li><li>Boolean</li><li>Date</li><li>DateTime</li><li>Time</li><li>Timestamp</li></ul> |
+| SortOrder | Sort order |
 | Description_en | Description in English of what the measure actually represents, <br>such as ‘House price as a percentage of median salary’ |
 | Description_cy | Description in Welsh |
 
 Example measure or data type lookup table for our council tax example:
-| RefCode | Measure or data type | Format | Description_en | Description_cy |
-| :- | :- | :- | :- | :- |
-| 1 | Numerical value | Decimal | Council tax in £ | Treth cyngor mewn £ |
-| 2 | Percentage | Percentage | % of median monthly salary | % o ganolrif cyflog misol |
-| 3 | Rank | Integer | Rank of council tax band | Safle band treth gyngor |
+| RefCode | Measure or data type | Format | SortOrder | Description_en | Description_cy |
+| :- | :- | :- | :- | :- | :- |
+| 1 | Numerical value | Decimal | 1 | Council tax in £ | Treth cyngor mewn £ |
+| 2 | Percentage | Percentage | 2 | % of median monthly salary | % o ganolrif cyflog misol |
+| 3 | Rank | Integer | 3 | Rank of council tax band | Safle band treth gyngor |
 
 _Please note this example is for demonstration purposes only and is not a genuine lookup table for council tax data._
 
