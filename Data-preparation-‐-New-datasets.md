@@ -6,7 +6,7 @@ For new datasets you need to have a data table. The table should be in CSV forma
 * data values (including rows for any calculated totals or averages you want to include)
 * all relevant dimensions and [reference codes](#reference-data-lookup-tables-and-date-formatting)
 * [measure or data types](#measure-or-data-types)
-* [standardised shorthand](#notes) note codes to label specific data values (if required)
+* [standardised shorthand](#notes) note codes to label specific data values - this column **must still be included** even if you do not have any note codes
 
 In this guidance, we’ll be using the example scenario of data for council tax bands. Here are example rows of a data table for this scenario:
 
