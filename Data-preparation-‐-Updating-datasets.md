@@ -48,7 +48,7 @@ If you need to both add new data and replace existing data, you must combine the
 ## Removing data
 You should only remove data values if there is a legitimate, statistical reason for doing so. To remove data, you should follow the same process as for replacing data but with:
 * empty cells for the removed data values
-* the [appropriate data value note shorthand](notes) included to explain why the data is no longer present
+* the [appropriate data value note shorthand](notes) included to explain why the data value is no longer present
 
 Depending on the reason for removal, it may be necessary to add an explanation to the [‘Statistical quality’ metadata section](Data-preparation-%E2%80%90-New-datasets#statistical-quality).
 
