@@ -48,7 +48,7 @@ If you need to both add new data and replace existing data, you must combine the
 ## Removing data
 You should only remove data values if there is a legitimate, statistical reason for doing so. To remove data, you should follow the same process as for replacing data but with:
 * empty cells for the removed data values
-* the [appropriate data value note shorthand](notes) included to explain why the data value is no longer present
+* the [appropriate data value note shorthand](notes) to explain why the data value is no longer present, as well as the ‘r’ indicating this is a revision
 
 Depending on the reason for removal, it may be necessary to add an explanation to the [‘Statistical quality’ metadata section](Data-preparation-%E2%80%90-New-datasets#statistical-quality).
 
@@ -56,9 +56,9 @@ Example rows of update data table for council tax bands, removing data for counc
 
 | AreaCode | YearCode | BandCode | NoteCodes | Measure or data type | Data |
 | :- | :- | :- | :- | :- | :- |
-| 512 | 1998/99 | A- | z |   |   |
-| 512 | 1999/00 | A- | z |   |   |
-| 512 | 2000/01 | A- | z |   |   |
+| 512 | 1998/99 | A- | z,r |   |   |
+| 512 | 1999/00 | A- | z,r |   |   |
+| 512 | 2000/01 | A- | z,r |   |   |
 | 512 | 2001/02 | A- |   | 1 | 359.52 |
 | 512 | 2002/03 | A- |   | 1 | 395.03 |
 
