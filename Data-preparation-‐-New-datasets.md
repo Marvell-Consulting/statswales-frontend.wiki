@@ -174,7 +174,7 @@ It is important **these specific column headings** are used. Lookup table notes 
 ### Dimension names
 When you add reference data in SW3, you’ll also need to add what you want the dimension to be called on the consumer side, for example ‘Local authorities’. It is important that this name is **concise** and **clearly explains** what the dimension contains.
 
-### Measure or data types
+## Measure or data types
 A measure or data type indicates what the data value represents. You **must** include a column for this in your data table, even if there is only one type of measure or data value in your dataset. Including the measure or data type helps consumers better understand the data in your dataset.
 
 For a dimension containing measure or data types, you should prepare your own lookup table, which you will upload to SW3. It should be in [csv format](#csv-format) and contain the following columns and contents:
