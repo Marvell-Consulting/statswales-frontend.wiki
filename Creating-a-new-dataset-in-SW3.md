@@ -53,7 +53,7 @@ The [list of teams and associated emails [link TBD]]#) is centrally managed. If 
 * provide the team and its email address in both English and Welsh
 
 #### Dataset ID
-Once you select a team, this will generate the ID for your cube. The ID consists of a unique combination of the 4 letter code for your team and 4 numbers. For example, TRAN2001 for a ‘Transport’ dataset.
+Once you select a team, this will generate the ID for your dataset. The ID consists of a unique combination of the 4 letter code for your team and 4 numbers. For example, TRAN2001 for a ‘Transport’ dataset.
 
 ### When the dataset should be published
 Indicate what date and time the dataset should be published. 
