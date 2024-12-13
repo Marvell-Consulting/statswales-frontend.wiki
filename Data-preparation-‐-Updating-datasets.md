@@ -62,7 +62,7 @@ Example rows of update data table for council tax bands, removing data for counc
 | 512 | 2001/02 | A- |   | 1 | 359.52 |
 | 512 | 2002/03 | A- |   | 1 | 395.03 |
 
-Please note this example is for demonstration purposes only and is not a genuine update.
+_Please note this example is for demonstration purposes only and is not a genuine update._
 
 ## Updating metadata
 Any [section of the metadata](Data-preparation-%E2%80%90-New-datasets#metadata) can be updated if needed. This can be done whether the data itself is being updated or not. It may also be necessary to explain why the metadata has been changed, within the relevant section.
