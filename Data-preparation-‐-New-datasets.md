@@ -284,6 +284,10 @@ You should provide links to any related reports, which may include:
 
 You need to provide the URL of the report, and the link text that will appear on the webpage. The link text should be the title or a short description of the report, not the URL.
 
+If there are different URLs for the report for different languages, you should provide both URLs. The link text should clearly state what language the linked report is in. For example you might add these two links:
+* GOV.WALES statistics and research releases (English)
+* GOV.WALES statistics and research releases (Welsh)
+
 ### How often the dataset is updated
 Indicate whether the dataset will be regularly updated or not - either because it’s one-off data or it’s stopped being updated. You have the option to provide the period between updates in days, weeks, months, quarters or years.
 
