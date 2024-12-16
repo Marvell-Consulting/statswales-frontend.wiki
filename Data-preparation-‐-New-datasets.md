@@ -95,10 +95,13 @@ Local authorities can be grouped into the following hierarchies:
 
 If your data involves any of these hierarchies, you need to **include values for all hierarchical groupings**. These will be either [totals or averages](#totals-and-averages). For example, the values for each economic region will be a total of all the local authorities in that region.
 
-#### Date formatting
+### Date formatting
 SW3 can only accept certain date formats in your data table. When you [build your dataset](Creating-a-new-dataset-in-SW3) in SW3, for dimensions containing dates [you’ll be asked about the date formats you’ve used](Creating-a-new-dataset-in-SW3#date-formatting).
 
 The dates that will appear on the consumer website, that is the English and Welsh descriptions, are standardised and built into the system.
+
+####Periods of time
+For example, months, quarters or years for which data values apply to.
 
 ##### Year formats
 | Format in data table | Example | How it will appear on website |
@@ -132,14 +135,6 @@ Any of the year formats followed by a month code.
 | mMM | 2022m01 | January 2022 |
 | MM | 202201 | January 2022 |
 
-##### Specific dates
-| Format in data table | Example | How it will appear on website |
-| :- | :- | :- |
-| DD/MM/YYYY | 01/01/2022 | 1 January 2022 |
-| DD-MM-YYYY | 01-01-2022 | 1 January 2022 |
-| YYYY-MM-DD | 2022-01-01 | 1 January 2022 |
-| YYYYMMDD | 20220101 | 1 January 2022 |
-
 ##### Year type
 You also need to know the type of year the dimension covers, either:
 * Calendar (1 January to 31 December)
@@ -147,6 +142,19 @@ You also need to know the type of year the dimension covers, either:
 * Financial (1 April to 31 March)
 * Tax (6 April to 5 April)
 * Academic (1 September to 31 August)
+
+##### Multiple periods in the same dataset
+Your dataset can contain data for multiple time periods. For example, monthly values with quarterly and yearly totals. 
+
+You **must use consistent year formatting** for all time periods present in the dataset. For example if you use ‘YYYY’ for years, you would use ‘YYYYQx’ for quarters and YYYYMM for months.
+
+##### Specific dates
+| Format in data table | Example | How it will appear on website |
+| :- | :- | :- |
+| DD/MM/YYYY | 01/01/2022 | 1 January 2022 |
+| DD-MM-YYYY | 01-01-2022 | 1 January 2022 |
+| YYYY-MM-DD | 2022-01-01 | 1 January 2022 |
+| YYYYMMDD | 20220101 | 1 January 2022 |
 
 ### User-generated reference data
 For dimensions not containing any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
