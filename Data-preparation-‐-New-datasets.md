@@ -100,7 +100,7 @@ SW3 can only accept certain date formats in your data table. When you [build you
 
 The dates that will appear on the consumer website, that is the English and Welsh descriptions, are standardised and built into the system.
 
-####Periods of time
+#### Periods of time
 For example, months, quarters or years for which data values apply to.
 
 ##### Year formats
@@ -148,7 +148,9 @@ Your dataset can contain data for multiple time periods. For example, monthly va
 
 You **must use consistent year formatting** for all time periods present in the dataset. For example if you use ‘YYYY’ for years, you would use ‘YYYYQx’ for quarters and YYYYMM for months.
 
-##### Specific dates
+##### Specific points in time
+For example, specific dates when data values were collected.
+
 | Format in data table | Example | How it will appear on website |
 | :- | :- | :- |
 | DD/MM/YYYY | 01/01/2022 | 1 January 2022 |
