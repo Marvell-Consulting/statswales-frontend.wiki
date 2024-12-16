@@ -146,7 +146,7 @@ You also need to know the type of year the dimension covers, either:
 ##### Multiple periods in the same dataset
 Your dataset can contain data for multiple time periods. For example, monthly values with quarterly and yearly totals. 
 
-You **must use consistent year formatting** for all time periods present in the dataset. For example if you use ‘YYYY’ for years, you would use ‘YYYYQx’ for quarters and YYYYMM for months.
+You **must use consistent year formatting** for all time periods present in the dataset. For example if you use ‘YYYY’ for years, you could use ‘YYYYQx’ for quarters and 'YYYYMM' for months.
 
 #### Specific points in time
 For example, specific dates when data values were collected.
