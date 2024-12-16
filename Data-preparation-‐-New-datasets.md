@@ -159,7 +159,7 @@ For example, specific dates when data values were collected.
 | YYYYMMDD | 20220101 | 1 January 2022 |
 
 ### User-generated reference data
-For dimensions not containing any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
+For dimensions not containing dates or any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
 
 Your lookup table should be in [csv format](#csv-format) and contain the following columns:
 | Heading | What the column contains |
