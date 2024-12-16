@@ -148,7 +148,7 @@ Your dataset can contain data for multiple time periods. For example, monthly va
 
 You **must use consistent year formatting** for all time periods present in the dataset. For example if you use ‘YYYY’ for years, you would use ‘YYYYQx’ for quarters and YYYYMM for months.
 
-##### Specific points in time
+#### Specific points in time
 For example, specific dates when data values were collected.
 
 | Format in data table | Example | How it will appear on website |
