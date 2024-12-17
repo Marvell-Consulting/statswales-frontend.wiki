@@ -163,6 +163,24 @@ For dimensions not containing dates or any of the [standardised reference data](
 
 Your lookup table should be in [csv format](#csv-format) and in one of the following formats.
 
+#### 2-row format (preferred)
+| Heading | What the column contains |
+| :- | :- |
+| refcode | Reference codes |
+| language | Language used, either 'en' or 'cy' |
+| description | Description |
+| sort_order | Sort order |
+| notes | Notes |
+
+Example part of lookup table for tax band code:
+| refcode | language | description | sort_order | notes |
+| :- | :- | :- | :- | :- |
+| A- | en | A- | 1 | |
+| A- | cy | A- | 1 | |
+| A | en | A | 2 | |
+| A | cy | A | 2 | |
+| B | en | B | 3 | |
+
 #### Single row format
 | Heading | What the column contains |
 | :- | :- |
@@ -181,24 +199,6 @@ Example part of lookup table for tax band code:
 | B | B | B | 3 | | |
 | C | C | C | 4 | | |
 | D | D | D | 5 | | |
-
-#### 2-row format
-| Heading | What the column contains |
-| :- | :- |
-| refcode | Reference codes |
-| language | Language used, either 'en' or 'cy' |
-| description | Description |
-| sort_order | Sort order |
-| notes | Notes |
-
-Example part of lookup table for tax band code:
-| refcode | language | description | sort_order | notes |
-| :- | :- | :- | :- | :- |
-| A- | en | A- | 1 | |
-| A- | cy | A- | 1 | |
-| A | en | A | 2 | |
-| A | cy | A | 2 | |
-| B | en | B | 3 | |
 
 #### Headings and notes
 
