@@ -336,6 +336,21 @@ For example a healthcare related dataset may be tagged to a single topic tag ‘
 
 This selection will allow consumers to more easily locate and identify datasets of interest to them. It’s important to consider the different ways consumers may categorise what a dataset covers.
 
+#### Business, economy and labour market
+* Business
+* Economic indices
+* Employment
+* Gross disposable household income
+* Gross value added
+* Research and development
+
+#### Crime, fire and rescue
+* Crime and justice
+* Fire and rescue incidents
+* Fire services
+* Police
+
+
 | High level | Secondary level |
 | :- | :- |
 | Business, economy and labour market | Business |
