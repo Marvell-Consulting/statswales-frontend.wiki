@@ -207,7 +207,10 @@ It is important **these specific column headings** are used.
 Lookup table notes can be provided, but **are not currently shown in the consumer view** in SW3. If notes contain important information, you should ensure this information is also provided in the most appropriate [metadata section](#metadata).
 
 ### Dimension names
-When you add reference data in SW3, you’ll also need to add what you want the dimension to be called on the consumer side, for example ‘Local authorities’. It is important that this name is **concise** and **clearly explains** what the dimension contains.
+When you add reference data in SW3, you’ll also need to add what you want the dimension to be called on the consumer side. The name should be:
+* concise
+* clearly explain what the dimension contains
+* in sentence case, except for proper nouns, for example 'Local authorities'
 
 ## Measure or data types
 A measure or data type indicates what the data value represents. You **must** include a column for this in your data table, even if there is only one type of measure or data value in your dataset. Including the measure or data type helps consumers better understand the data in your dataset.
@@ -216,15 +219,15 @@ For a dimension containing measure or data types, you should prepare your own lo
 
 | Heading | What the column contains |
 | :- | :- |
-| RefCode | Reference codes |
-| Measure or data type | Any of the following:<ul><li>Numerical values</li><li>Percentage</li><li>Rank</li><li>Decile</li><li>Quintile</li><li>...</li></ul> |
-| Format | Any of the following:<ul><li>Decimal</li><li>Float</li><li>Integer</li><li>Long</li><li>Percentage</li><li>String</li><li>Boolean</li><li>Date</li><li>DateTime</li><li>Time</li><li>Timestamp</li></ul> |
-| SortOrder | Sort order |
-| Description_en | Description in English of what the measure actually represents, <br>such as ‘House price as a percentage of median salary’ |
-| Description_cy | Description in Welsh |
+| refcode | Reference codes |
+| measure | Any of the following:<ul><li>numerical values</li><li>percentage</li><li>rank</li><li>decile</li><li>quintile</li><li>...</li></ul> |
+| format | Any of the following:<ul><li>decimal</li><li>Float</li><li>integer</li><li>long</li><li>percentage</li><li>string</li><li>boolean</li><li>date</li><li>datetime</li><li>time</li><li>timestamp</li></ul> |
+| sort_order | Sort order |
+| description_en | Description in English of what the measure actually represents, <br>such as ‘House price as a percentage of median salary’ |
+| description_cy | Description in Welsh |
 
 Example measure or data type lookup table for our council tax example:
-| RefCode | Measure or data type | Format | SortOrder | Description_en | Description_cy |
+| refcode | measure | format | sort_order | description_en | description_cy |
 | :- | :- | :- | :- | :- | :- |
 | 1 | Numerical value | Decimal | 1 | Council tax in £ | Treth cyngor mewn £ |
 | 2 | Percentage | Percentage | 2 | % of median monthly salary | % o ganolrif cyflog misol |
