@@ -158,28 +158,53 @@ For example, specific dates when data values were collected.
 | YYYY-MM-DD | 2022-01-01 | 1 January 2022 |
 | YYYYMMDD | 20220101 | 1 January 2022 |
 
-### User-generated reference data
+### User-generated reference data (Lookup tables)
 For dimensions not containing dates or any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
 
-Your lookup table should be in [csv format](#csv-format) and contain the following columns:
+Your lookup table should be in [csv format](#csv-format) and in one of the following formats.
+
+#### Single row format
 | Heading | What the column contains |
 | :- | :- |
-| RefCode | Reference codes |
-| Description_en | Description (English) |
-| Description_cy | Description (Welsh) |
-| SortOrder | Sort order (if needed) |
-| Hierarchy | Hierarchy |
+| refcode | Reference codes |
+| description_en | Description (English) |
+| description_cy | Description (Welsh) |
+| sort_order | Sort order |
+| notes_en | Notes (English) |
+| notes_cy | Notes (Welsh) |
 
 Example part of lookup table for tax band code:
-| RefCode | Description_en | Description_cy | SortOrder |
-| :- | :- | :- | :- |
-| A- | A- | A- | 1 |
-| A | A | A | 2 |
-| B | B | B | 3 |
-| C | C | C | 4 |
-| D | D | D | 5 |
+| refcode | description_en | description_cy | sort_order | notes_en | notes_cy |
+| :- | :- | :- | :- | :- | :- |
+| A- | A- | A- | 1 | | |
+| A | A | A | 2 | | |
+| B | B | B | 3 | | |
+| C | C | C | 4 | | |
+| D | D | D | 5 | | |
 
-It is important **these specific column headings** are used. Lookup table notes are not accepted in SW3. Any notes needed should be provided in the most appropriate [metadata section](#metadata).
+#### 2-row format
+| Heading | What the column contains |
+| :- | :- |
+| refcode | Reference codes |
+| language | Language used, either 'en' or 'cy' |
+| description | Description |
+| sort_order | Sort order |
+| notes | Notes |
+
+Example part of lookup table for tax band code:
+| refcode | language | description | sort_order | notes |
+| :- | :- | :- | :- | :- |
+| A- | en | A- | 1 | |
+| A- | cy | A- | 1 | |
+| A | en | A | 2 | |
+| A | cy | A | 2 | |
+| B | en | B | 3 | |
+
+#### Headings and notes
+
+It is important **these specific column headings** are used. 
+
+Lookup table notes can be provided, but **are not currently shown in the consumer view** in SW3. If notes contain important information, you should ensure this information is also provided in the most appropriate [metadata section](#metadata).
 
 ### Dimension names
 When you add reference data in SW3, you’ll also need to add what you want the dimension to be called on the consumer side, for example ‘Local authorities’. It is important that this name is **concise** and **clearly explains** what the dimension contains.
