@@ -220,7 +220,7 @@ For a dimension containing measure or data types, you should prepare your own lo
 | Heading | What the column contains |
 | :- | :- |
 | refcode | Reference codes |
-| measure | Any of the following:<ul><li>numerical values</li><li>percentage</li><li>rank</li><li>decile</li><li>quintile</li><li>...</li></ul> |
+| measure | Any of the following:<ul><li>count</li><li>percentage</li><li>rate</li><li>rank</li><li>numerator</li><li>denominator</li><li>index value</li><li>mode</li><li>median</li><li>mean</li><li>standard deviation</li><li>variance</li><li>quartile</li><li>quintile</li><li>decile</li><li>percentile</li></ul> |
 | format | Any of the following:<ul><li>decimal</li><li>Float</li><li>integer</li><li>long</li><li>percentage</li><li>string</li><li>boolean</li><li>date</li><li>datetime</li><li>time</li><li>timestamp</li></ul> |
 | sort_order | Sort order |
 | description_en | Description in English of what the measure actually represents, <br>such as ‘House price as a percentage of median salary’ |
