@@ -2,7 +2,7 @@ Datasets consist of a set of statistics and their associated metadata. The datas
 
 ## Data tables
 
-For new datasets you need to have a data table. The table should be in CSV format and contain columns for:
+For new datasets you need to have a data table. The table should be in CSV (UTF-8) format and contain columns for:
 * data values (including rows for any calculated [totals or averages](#totals-and-averages) you want to include)
 * all relevant dimensions and [reference codes](#reference-data-lookup-tables-and-date-formatting)
 * [measure or data types](#measure-or-data-types)
@@ -19,7 +19,7 @@ In this guidance, we’ll be using the example scenario of data for council tax 
 | 512 | 199697 | D | | 1 | 462.39 |
 
 ### CSV format
-The CSV file should have:
+The CSV file should be in UTF-8 format and have:
 * values separated by commas
 * headings in the first row
 * " " used for quote marks, if needed
