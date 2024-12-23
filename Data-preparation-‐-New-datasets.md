@@ -10,7 +10,7 @@ For new datasets you need to have a data table. The table should be in CSV (UTF-
 
 In this guidance, we’ll be using the example scenario of data for council tax bands. Here are example rows of a data table for this scenario:
 
-| AreaCode | YearCode | BandCode | NoteCodes | Measure or data type | Data |
+| AreaCode | YearCode | BandCode | NoteCodes | Measure | Data |
 | :- | :- | :- | :- | :- | :- |
 | 512 | 199697 | A- | | 1 | 256.88 |
 | 512 | 199697 | A | x | | |
