@@ -194,7 +194,7 @@ For a dimension containing measures, you should prepare your own lookup table, w
 | format | Any of the following:<ul><li>decimal</li><li>float</li><li>integer</li><li>long</li><li>percentage</li><li>string</li><li>text</li><li>date</li><li>datetime</li><li>time</li></ul> |
 | decimal | Number of decimal places to show, if relevant |
 
-Example measure or data type lookup table for our council tax example:
+Example measure lookup table for our council tax example:
 | refcode | type | format | sort | description_en | description_cy |
 | :- | :- | :- | :- | :- | :- |
 | 1 | count | decimal | 1 | Council tax in £ | Treth cyngor mewn £ |
