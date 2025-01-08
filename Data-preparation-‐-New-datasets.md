@@ -2,7 +2,7 @@ Datasets consist of a set of statistics and their associated metadata. The datas
 
 ## Data tables
 
-For new datasets you need to have a data table. The table should be in CSV (UTF-8) format and contain columns for:
+For new datasets you need to have a data table. The table should be in [CSV format](#csv-format) and contain columns for:
 * data values (including rows for any calculated [totals or averages](#totals-and-averages) you want to include)
 * all relevant dimensions and [reference codes](#reference-data-lookup-tables-and-date-formatting)
 * [measure or data types](#measure-or-data-types)
@@ -19,12 +19,14 @@ In this guidance, we’ll be using the example scenario of data for council tax 
 | 512 | 199697 | D | | 1 | 462.39 |
 
 ### CSV format
-The CSV file should be in UTF-8 format and have:
+CSV files should have:
 * values separated by commas
 * headings in the first row
 * " " used for quote marks, if needed
 * columns in any order
 * data values as numeric values only
+
+The preferred format for CSVs is UTF-8, as this works better with any special characters used. This format should be an option in the software you use to generate CSVs, and may be under 'text encoding' or similar. In Excel, 'CSV UTF-8' is under common formats in the 'Save as' options.
 
 ### Headings
 Column headings should have meaningful names, so that you know what each column contains. This will be important when [uploading your CSV](creating-a-new-dataset-in-SW3) into SW3. They can have spaces between words if required.
@@ -39,61 +41,25 @@ In our council tax example, the AreaCode dimension refers to local authorities. 
 
 If your data contains hierarchies with multiple layers - for example economic regions, which are groupings of local authorities - you can provide multiple totals or averages. For example, a total for each economic region and a total for Wales.
 
-## Reference data (lookup tables and date formatting)
+## Reference data (date formatting and lookup tables)
 When you build your dataset in SW3, you’ll need to select reference data for each dimension in your data table. In our example table, this would mean selecting lookup tables for ‘AreaCode’ and ‘BandCode’, and confirming date formats for 'YearCode'. You do not need to add lookup tables for [data value notes](#notes).
 
 ### Standardised reference data
-SW3 has standardised, centrally-managed lookup tables for:
+SW3 does not use lookup tables for dimensions containing dates, instead taking a [standardised approach to formatting](#date-formatting).
+
+In addition, in the near future SW3 will have standardised, centrally-managed lookup tables for:
 * age
 * ethnicity
 * geography
 * religion
 * sex and gender
 
-SW3 does not use lookup tables for dimensions containing dates, instead taking a [standardised approach to formatting](#date-formatting).
+Implementing this standardised reference data for these data types will:
+* ensure better consistency across StatsWales
+* standardise English and Welsh descriptions
+* improve usability for data consumers
 
-Using standardised reference data for these data types:
-* ensures better consistency across StatsWales
-* standardises English and Welsh descriptions
-* improves usability for data consumers
-
-You can [access the standardised lookup tables [link TBD]](#) at any time. You **must use** the reference codes that appear in these lookup tables in your data table. This will ensure that the system can build your dataset effectively and with less chance of errors.
-
-#### Geography
-SW3 contains standardised lookup tables and hierarchies for:
-* Agricultural regions
-* Built-up areas
-* Economic regions
-* Education consortia
-* Electoral wards
-* ITL (International Territorial Levels) regions
-* Fire and rescue authorities
-* GP practices
-* Hospitals
-* National parks
-* Local authorities
-* Local authorities divided into areas inside and outside national parks
-* Local health boards
-* Primary care clusters
-* Police authorities
-* Rail stations
-* Schools
-* Senedd constituencies
-* Senedd electoral regions
-* Super output areas (MSOAs and LSOAs)
-* UK regions
-* Westminster constituencies
-
-Local authorities can be grouped into the following hierarchies:
-* Agricultural regions
-* City regions
-* Economic regions
-* Education consortia
-* Fire and rescue authorities
-* Local health boards
-* Police authorities
-
-If your data involves any of these hierarchies, you need to **include values for all hierarchical groupings**. These will be either [totals or averages](#totals-and-averages). For example, the values for each economic region will be a total of all the local authorities in that region.
+This guidance will be updated once this standardised reference data has been implemented.
 
 ### Date formatting
 SW3 can only accept certain date formats in your data table. When you [build your dataset](Creating-a-new-dataset-in-SW3) in SW3, for dimensions containing dates [you’ll be asked about the date formats you’ve used](Creating-a-new-dataset-in-SW3#date-formatting).
@@ -158,47 +124,51 @@ For example, specific dates when data values were collected.
 | YYYY-MM-DD | 2022-01-01 | 1 January 2022 |
 | YYYYMMDD | 20220101 | 1 January 2022 |
 
-### User-generated reference data (Lookup tables)
-For dimensions not containing dates or any of the [standardised reference data](#standardised-reference-data), you should prepare your own lookup tables, which you will upload to SW3. In our example, this would be the case for the ‘BandCode’ dimension, which uses domain-specific reference codes for council tax bands.
+### Lookup tables
+For dimensions not containing dates, you should prepare your own lookup tables, which you will upload to SW3.
 
-Your lookup table should be in [csv format](#csv-format) and in one of the following formats.
+A lookup table tells the system what each of the reference codes used in a relevant dimension represents. It's important that the reference codes in the dimension in the data table **match exactly** with those in the lookup table.
+
+Your lookup table should be in [CSV format](#csv-format) and in one of the following formats.
 
 #### 2-row format (preferred)
 | Heading | What the column contains |
 | :- | :- |
 | refcode | Reference codes |
-| language | Language used, either 'en' or 'cy' |
+| hierarchy | Indicate if a value hierarchically relates to other values |
+| sort | Sort order |
 | description | Description |
-| sort_order | Sort order |
-| notes | Notes |
+| lang | Language used, either 'en' or 'cy' |
+| note | Notes |
 
 Example part of lookup table for tax band code:
-| refcode | language | description | sort_order | notes |
-| :- | :- | :- | :- | :- |
-| A- | en | A- | 1 | |
-| A- | cy | A- | 1 | |
-| A | en | A | 2 | |
-| A | cy | A | 2 | |
-| B | en | B | 3 | |
+| refcode | hierarchy | sort | description | lang | note |
+| :- | :- | :- | :- | :- | :- |
+| A- | | 1 | A- | en | |
+| A- | | 1 | A- | cy | |
+| A | | 2 | A | en | |
+| A | | 2 | A | cy | |
+| B | | 3 | B | en | |
 
 #### Single row format
 | Heading | What the column contains |
 | :- | :- |
 | refcode | Reference codes |
+| hierarchy | Indicate if a value hierarchically relates to other values |
+| sort | Sort order |
 | description_en | Description (English) |
 | description_cy | Description (Welsh) |
-| sort_order | Sort order |
-| notes_en | Notes (English) |
-| notes_cy | Notes (Welsh) |
+| note_en | Notes (English) |
+| note_cy | Notes (Welsh) |
 
 Example part of lookup table for tax band code:
-| refcode | description_en | description_cy | sort_order | notes_en | notes_cy |
-| :- | :- | :- | :- | :- | :- |
-| A- | A- | A- | 1 | | |
-| A | A | A | 2 | | |
-| B | B | B | 3 | | |
-| C | C | C | 4 | | |
-| D | D | D | 5 | | |
+| refcode | hierarchy | sort | description_en | description_cy | note_en | note_cy |
+| :- | :- | :- | :- | :- | :- | :- |
+| A- | | 1 | A- | A- | | |
+| A | | 2 | A | A | | |
+| B | | 3 | B | B | | |
+| C | | 4 | C | C | | |
+| D | | 5 | D | D | | |
 
 #### Headings and notes
 
@@ -207,31 +177,29 @@ It is important **these specific column headings** are used.
 Lookup table notes can be provided, but **are not currently shown in the consumer view** in SW3. If notes contain important information, you should ensure this information is also provided in the most appropriate [metadata section](#metadata).
 
 ### Dimension names
-When you add reference data in SW3, you’ll also need to add what you want the dimension to be called on the consumer side. The name should be:
-* concise
-* clearly explain what the dimension contains
+When you add reference data in SW3, you’ll also need to add what you want the dimension to be called on the consumer side. 
+
+Dimension names should be:
+* concise and clearly explain what the dimension contains
 * in sentence case, except for proper nouns, for example 'Local authorities'
 
 ## Measure or data types
-A measure or data type indicates what the data value represents. You **must** include a column for this in your data table, even if there is only one type of measure or data value in your dataset. Including the measure or data type helps consumers better understand the data in your dataset.
+A measure, or data type, indicates what the data value represents. You **must** include a column for this in your data table, even if there is only one type of measure in your dataset. Including measures helps consumers better understand the data in your dataset.
 
-For a dimension containing measure or data types, you should prepare your own lookup table, which you will upload to SW3. It should be in [csv format](#csv-format) and contain the following columns and contents:
+For a dimension containing measures, you should prepare your own lookup table, which you will upload to SW3. It should be in the same format as other [lookup tables](#lookup-tables), with the following additional columns:
 
 | Heading | What the column contains |
 | :- | :- |
-| refcode | Reference codes |
-| measure | Any of the following:<ul><li>count</li><li>percentage</li><li>rate</li><li>rank</li><li>numerator</li><li>denominator</li><li>index value</li><li>mode</li><li>median</li><li>mean</li><li>standard deviation</li><li>variance</li><li>quartile</li><li>quintile</li><li>decile</li><li>percentile</li></ul> |
-| format | Any of the following:<ul><li>decimal</li><li>float</li><li>integer</li><li>long</li><li>percentage</li><li>string</li><li>boolean</li><li>date</li><li>datetime</li><li>time</li><li>timestamp</li></ul> |
-| sort_order | Sort order |
-| description_en | Description in English of what the measure actually represents, <br>such as ‘House price as a percentage of median salary’ |
-| description_cy | Description in Welsh |
+| type | Any of the following:<ul><li>count</li><li>percentage</li><li>rate</li><li>rank</li><li>numerator</li><li>denominator</li><li>index value</li><li>mode</li><li>median</li><li>mean</li><li>standard deviation</li><li>variance</li><li>quartile</li><li>quintile</li><li>decile</li><li>percentile</li></ul> |
+| format | Any of the following:<ul><li>decimal</li><li>float</li><li>integer</li><li>long</li><li>percentage</li><li>string</li><li>text</li><li>date</li><li>datetime</li><li>time</li></ul> |
+| decimal | Number of decimal places to show, if relevant |
 
 Example measure or data type lookup table for our council tax example:
-| refcode | measure | format | sort_order | description_en | description_cy |
+| refcode | type | format | sort | description_en | description_cy |
 | :- | :- | :- | :- | :- | :- |
-| 1 | Numerical value | Decimal | 1 | Council tax in £ | Treth cyngor mewn £ |
-| 2 | Percentage | Percentage | 2 | % of median monthly salary | % o ganolrif cyflog misol |
-| 3 | Rank | Integer | 3 | Rank of council tax band | Safle band treth gyngor |
+| 1 | count | decimal | 1 | Council tax in £ | Treth cyngor mewn £ |
+| 2 | percentage | percentage | 2 | % of median monthly salary | % o ganolrif cyflog misol |
+| 3 | rank | integer | 3 | Rank of council tax band | Safle band treth gyngor |
 
 _Please note this example is for demonstration purposes only and is not a genuine lookup table for council tax data._
 
