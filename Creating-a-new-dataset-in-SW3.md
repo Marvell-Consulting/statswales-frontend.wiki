@@ -3,7 +3,7 @@ From your home screen, click ‘Create new dataset’. Using your [prepared data
 1. Add title
 1. Upload your data table
 1. Indicate what each column in the data table contains, either:<ul><li>data values</li><li>a dimension</li><li>a dimension containing dates</li><li>measure or data types</li><li>note codes</li></ul>
-1. Add reference data for each dimension<ul><li>Select from the [standardised reference data](Data-preparation-%E2%80%90-New-datasets#standardised-reference-data) or upload [your own lookup table](Data-preparation-%E2%80%90-New-datasets#standardised-reference-data)</li><li>For dimensions containing dates, answer the questions about date formatting</li><li>Name the dimensions</li><li>For measure or data types, upload the [appropriate lookup table](Data-preparation-%E2%80%90-New-datasets#measure-or-data-types)</li></ul>
+1. Add reference data for each dimension<ul><li>For dimensions containing dates, answer the questions about date formatting</li><li>Name the dimensions</li><li>For measure or data types, upload the [appropriate lookup table](Data-preparation-%E2%80%90-New-datasets#measure-or-data-types)</li></ul>
 
 ### Date formatting
 For dimensions containing dates, you’ll need to answer a set of questions about the date format used.
